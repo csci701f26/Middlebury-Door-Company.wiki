@@ -2,7 +2,7 @@
 
 ### Security/Privacy
 
-Our pr
+Our project uses communication over Wifi. Inherit risks associated with Wifi include ... . More risks associated with Wifi communication can be found on the [Cybersecurity and Infrastructure Security Agency](https://www.cisa.gov/news-events/news/securing-wireless-networks)
 
 ### Accessability 
 
@@ -11,4 +11,4 @@ Our project does not physically open the door, so users will need to be able to 
 
 ## Ethical Considerations in creation
 
-We purchased three items from Amazon, who we cannot verify for ethical worker practices. Adafruit Technologies has listed public licenses that we can use. Adafruit has not published a single statement on their distribution, but shares a list of all their distributors [here](https://www.adafruit.com/distributors)
+We purchased three items from Amazon, who we cannot verify for ethical worker practices. Adafruit Technologies has listed public licenses that we can use. Adafruit has not published a single statement on their distribution, but shares a list of all their distributors [here](https://www.adafruit.com/distributors).
