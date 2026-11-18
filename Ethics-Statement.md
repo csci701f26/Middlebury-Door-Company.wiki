@@ -10,7 +10,7 @@
 
 ### Security/Privacy
 
-Our project uses communication over Wifi. Inherit risks associated with Wifi include ... . More risks associated with Wifi communication can be found on the [Cybersecurity and Infrastructure Security Agency](https://www.cisa.gov/news-events/news/securing-wireless-networks)
+Our project uses communication over Wifi. There are inherit risks associated with Wifi, which can be found on the [Cybersecurity and Infrastructure Security Agency](https://www.cisa.gov/news-events/news/securing-wireless-networks)
 
 ### Accessibility 
 
