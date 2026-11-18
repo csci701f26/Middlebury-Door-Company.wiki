@@ -1,10 +1,15 @@
 ## Ethical Considerations in usage
 
+### Stakeholders
+
+* People who live inside the house
+* * If they are not admins on the system, house residents loose a lot of freedom as they cannot control who enters their space. If they are admins, house residents benefit from the system as get extra control of comes into the house
+
 ### Security/Privacy
 
 Our project uses communication over Wifi. Inherit risks associated with Wifi include ... . More risks associated with Wifi communication can be found on the [Cybersecurity and Infrastructure Security Agency](https://www.cisa.gov/news-events/news/securing-wireless-networks)
 
-### Accessability 
+### Accessibility 
 
 You will need access to an internet connected device to interact with our project. To install and manage the system, you need a door.
 Our project does not physically open the door, so users will need to be able to physically interact with the door.
