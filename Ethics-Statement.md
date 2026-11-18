@@ -3,7 +3,7 @@
 ### Stakeholders
 
 * People who live inside the house
-* * If they are not admins on the system, house residents loose a lot of freedom as they cannot control who enters their space. If they are admins, house residents benefit from the system as get extra control of comes into the house
+  * If they are not admins on the system, house residents loose a lot of freedom as they cannot control who enters their space. If they are admins, house residents benefit from the system as get extra control of comes into the house
 
 ### Security/Privacy
 
