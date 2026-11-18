@@ -3,14 +3,14 @@
 ### Stakeholders
 
 * People who live inside the house
-  * If they are not admins on the system, house residents loose a lot of freedom as they cannot control who enters their space
-  * If they are admins, house residents benefit from the system as get extra control of comes into the house
+  * If they are not admins on the system, house residents lose a lot of freedom as they cannot control who enters their space
+  * If they are admins, house residents benefit from the system as they get extra control of who comes into the house
 * People who do not live inside the house
-  * For non-residents, both having and not having admin privileges still allow the users more freedom/access
+  * For non-residents, both having and not having admin privileges still the users more freedom/access
 
 ### Security/Privacy
 
-Our project uses communication over Wifi. There are inherit risks associated with Wifi, which can be found on the [Cybersecurity and Infrastructure Security Agency](https://www.cisa.gov/news-events/news/securing-wireless-networks)
+Our project uses communication over Wifi. There are inherit risks associated with Wifi, which can be found on the [Cybersecurity and Infrastructure Security Agency](https://www.cisa.gov/news-events/news/securing-wireless-networks) website.
 
 ### Accessibility 
 
