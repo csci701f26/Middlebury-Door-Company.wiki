@@ -5,8 +5,11 @@
 * People who live inside the house
   * If they are not admins on the system, house residents lose a lot of freedom as they cannot control who enters their space
   * If they are admins, house residents benefit from the system as they get extra control of who comes into the house
+  * Either way, residents can choose to use the device or the regular code entry
 * People who do not live inside the house
   * For non-residents, the system gives them more freedom in the form of access to the house. Non-resident admins can control who enters whenever they choose, while non-resident users and members can enter more easily than if they needed to wait for a resident to open the door.
+  * If non-residents already have the house code, they can choose to use the device or the regular code entry
+  * Non-residents without the code do not have the choice of entry method, but still likely gain easier access. 
 
 ### Security/Privacy
 
