@@ -23,6 +23,10 @@ You will need access to an internet connected device to interact with our projec
 
 Our system never locks the door or prevents anyone from opening it by hand. It only pulls the handle to override the lock, so the door can still be used normally if the device loses power, the battery dies, or Wifi goes down.
 
+### Benefits
+
+For all users, the device adds convenience. It offers a pathway to operate a door without having to input a code, which can be difficult in the cold or with limited fine motor ability. It also promotes security, as an alternative to using the device on a door is leaving the door open, which is a hazard.
+
 ## Ethical Considerations in creation
 
 We purchased three items from Amazon, which we cannot verify for ethical worker practices. Adafruit Industries has listed public licenses that we can use. We did not find a blanket statement from Adafruit on their distribution, but they share a list of all their distributors [here](https://www.adafruit.com/distributors). Throughout the process, we 3D printed in the [Middlebury Maker Space](https://makerspace.middcreate.net). The Maker Space has a collection bin for filament waste, but doesn’t publish what happens to it afterward. The extent of AI used in our creation process did not exceed Google AI overviews for syntax around coding the ESP32. No AI system was given context or details of our project.
